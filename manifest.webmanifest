@@ -1,0 +1,18 @@
+{
+  "name": "2027 Church Growth Workshop",
+  "short_name": "Church Growth 2027",
+  "description": "Interactive reading-based church leadership workshop",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#102a43",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
