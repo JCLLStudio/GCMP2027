@@ -1,4 +1,4 @@
-const CACHE='gcmp2027-v2';
+const CACHE='gcmp2027-v3';
 const ASSETS=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/icon.svg'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)));
