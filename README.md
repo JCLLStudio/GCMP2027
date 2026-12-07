@@ -14,8 +14,9 @@ A modern, reading-based digital workshop for the entire church: pastors, ministr
 
 ### Project structure
 - `index.html` — application shell
-- `styles.css` — responsive professional interface
-- `app.js` — original module content, workshop questions, navigation, local progress, and capstone
+- `css/styles.css` — responsive professional interface
+- `js/app.js` — original module content, workshop questions, navigation, local progress, and capstone
+- `html/` — reserved for additional HTML pages and templates (the main `index.html` stays at the repository root for GitHub Pages)
 - `manifest.webmanifest` — PWA metadata
 - `sw.js` — service worker and offline asset cache
 - `assets/icon.svg` — application icon
