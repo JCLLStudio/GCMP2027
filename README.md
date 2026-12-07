@@ -8,7 +8,10 @@ A modern, reading-based digital workshop for the entire church: pastors, ministr
 - Guided reflection questions with typed responses and selectable answers
 - Interactive workshop flow with module-to-module navigation
 - Local progress and answer saving on the current browser/device
-- 2027 Church Growth Master Plan capstone worksheet with text export
+- Module-level action commitments with owner, target date, and evidence of progress
+- Ten printable companion worksheets
+- Ten-section 2027 Church Growth Master Plan with module action carry-over
+- Master Plan export as TXT and JSON backup
 - Responsive desktop, tablet, and mobile layout
 - Installable Progressive Web App (PWA) with offline caching
 
@@ -16,7 +19,7 @@ A modern, reading-based digital workshop for the entire church: pastors, ministr
 - `index.html` — application shell
 - `css/styles.css` — responsive professional interface
 - `js/app.js` — original module content, workshop questions, navigation, local progress, and capstone
-- `html/` — reserved for additional HTML pages and templates (the main `index.html` stays at the repository root for GitHub Pages)
+- `html/module-01.html` through `html/module-10.html` — printable companion worksheets preserving each module's original teaching text, with reflection and action-planning fields
 - `manifest.webmanifest` — PWA metadata
 - `sw.js` — service worker and offline asset cache
 - `assets/icon.svg` — application icon
