@@ -18,7 +18,8 @@ A modern, reading-based digital workshop for the entire church: pastors, ministr
 ### Project structure
 - `index.html` — application shell
 - `css/styles.css` — responsive professional interface
-- `js/app.js` — original module content, workshop questions, navigation, local progress, and capstone
+- `js/course-content.js` — the ten original teaching modules, workshop questions, and final message, separated from the interface logic
+- `js/app.js` — navigation, workshop workflow, local progress, action commitments, and capstone
 - `html/module-01.html` through `html/module-10.html` — printable companion worksheets preserving each module's original teaching text, with reflection and action-planning fields
 - `manifest.webmanifest` — PWA metadata
 - `sw.js` — service worker and offline asset cache
